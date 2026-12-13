@@ -15,28 +15,28 @@
   </Options>
   <ProxyList>
     <Proxy id="100" type="SOCKS5">
-      <Address>192.232.48.19</Address>
+      <Address>38.188.49.118</Address>
       <Port>1080</Port>
       <Options>48</Options>
     </Proxy>
     <Proxy id="101" type="SOCKS5">
-      <Address>102.0.37.90</Address>
+      <Address>175.107.30.110</Address>
       <Port>1080</Port>
       <Options>48</Options>
     </Proxy>
     <Proxy id="102" type="SOCKS5">
-      <Address>104.222.245.104</Address>
-      <Port>20193</Port>
+      <Address>148.230.244.96</Address>
+      <Port>1080</Port>
       <Options>48</Options>
     </Proxy>
     <Proxy id="103" type="SOCKS5">
-      <Address>104.222.245.104</Address>
-      <Port>20119</Port>
+      <Address>104.223.81.248</Address>
+      <Port>1080</Port>
       <Options>48</Options>
     </Proxy>
     <Proxy id="104" type="SOCKS5">
-      <Address>208.87.128.239</Address>
-      <Port>9150</Port>
+      <Address>134.209.72.168</Address>
+      <Port>1080</Port>
       <Options>48</Options>
     </Proxy>
   </ProxyList>
